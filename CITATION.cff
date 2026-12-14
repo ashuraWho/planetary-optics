@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software by its commit identifier and cite the original sources listed in the README separately."
+title: "Fibre imaging and focus control"
+type: software
+authors:
+  - family-names: Anzellotti
+    given-names: Emanuele
+    orcid: "https://orcid.org/0009-0001-3976-3801"
+repository-code: "https://github.com/ashuraWho/planetary-optics"
+abstract: "Paraxial ray tracing, defocus and simulated spectral sampling along a surface profile."
